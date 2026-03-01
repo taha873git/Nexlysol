@@ -1,0 +1,26 @@
+version: '3.8'
+services:
+  web:
+    build: ./apps/web
+    ports:
+      - "3000:3000"
+  core-service:
+    build: ./services/core-service
+    ports:
+      - "8001:8000"
+  gateway-service:
+    build: ./services/gateway-service
+    ports:
+      - "8002:8000"
+  provisioning-service:
+    build: ./services/provisioning-service
+    ports:
+      - "8003:8000"
+  automation-service:
+    build: ./services/automation-service
+    ports:
+      - "8004:8000"
+  erp-service:
+    build: ./services/erp-service
+    ports:
+      - "8005:8000"
